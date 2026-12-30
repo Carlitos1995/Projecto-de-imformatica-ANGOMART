@@ -1,0 +1,173 @@
+
+/*cor do fundo */
+
+body{
+background:#2F4F4F;
+}
+
+/*efinição da página (largura,altura entre outros atributos)*/
+
+#tudo{
+width:1200px;
+height:800px;
+background-color:#E0FFFF;
+margin-top:50px;
+border-radius:10px;
+}
+
+/*Cabeçalho*/
+
+#cabeca{
+width:1200px;
+height:100px;
+background-color:#1ca2ce;
+}
+
+/*logotipo do mercado*/
+
+#img0{
+float:left;
+}
+
+/* cofiguração do meunu*/
+
+ul li{
+list-style-type:none;
+display:inline;
+font-size:25px;
+background:#1ca2ce;
+margin-right:5px;
+padding:2px;
+}
+
+/*Evento do mouse (rato)*/
+
+ul li:hover{
+background:#A52A2A;
+
+}
+
+/* cofiguração da lista ordenada, desordenada e a âncora*/
+
+ul li a{
+text-decoration:none;
+color:#fff;
+border-top:2px solid black;
+border-bottom:2px solid black;
+}
+
+/* controla o menu quanto a sua posição*/
+
+#menu{
+margin-top:-55px;
+margin-right:20px;
+}
+
+#fb{
+margin-right:0px;
+margin-top:5px;
+height:30px;
+width:30px;
+}
+#tw{
+margin-top:-100px;
+margin-top:5px;
+height:30px;
+width:30px;
+}
+#pesq{
+margin-top:-5px;
+}
+pre {
+color:white;
+}
+h3{
+color:white;
+}
+#menulateral{
+     width:200px;
+   height:690px;   
+   background-color:#1ca2ce ;
+   float:left;
+   margin-left:-125px;
+   border-radius:10px;
+}
+
+#img1{
+margin-left:5px;
+}
+/*outros*/
+
+#ico0{
+	 float:left;
+	 width:25px;
+	 height:30px;
+	 margin-left:100px;
+	 margin-top:-10px;
+	 }
+
+#janela2{
+width:250px;
+height:150px;
+position:relative;
+float:left;
+margin-left:-20px;
+color:#696969;
+
+}
+#tv{
+margin-left:10px;
+}
+#janela3{
+width:250px;
+height:150px;
+position:relative;
+margin-left:160px;
+color:#696969;
+
+}
+
+#janela4{
+width:250px;
+height:150px;
+position:relative;
+color:#696969;
+float:right;
+margin-right:80px;
+margin-top:-150px;
+}
+#janela5{
+width:190px;
+height:25px;
+position:relative;
+float:left;
+margin-left:5px;
+color:#696969;
+background:white;
+font-size:20px;
+}
+#janela6{
+width:190px;
+height:25px;
+position:relative;
+float:left;
+margin-left:5px;
+color:#696969;
+background:white;
+font-size:20px;
+}
+#janela7{
+width:190px;
+height:25px;
+position:relative;
+float:left;
+margin-left:5px;
+color:#696969;
+background:white;
+font-size:20px;
+}
+
+
+
+
+

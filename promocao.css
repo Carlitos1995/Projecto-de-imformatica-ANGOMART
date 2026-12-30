@@ -1,0 +1,155 @@
+
+/*cor do fundo */
+
+body{
+background:#2F4F4F;
+}
+
+/*efinição da página (largura,altura entre outros atributos)*/
+
+#tudo{
+width:1200px;
+height:1100px;
+background-color:#E0FFFF;
+margin-top:50px;
+border-radius:5px;
+}
+
+/*Cabeçalho*/
+
+#cabeca{
+width:1200px;
+height:100px;
+background-color:#1ca2ce;
+}
+
+/*logotipo do mercado*/
+
+#img0{
+float:left;
+}
+
+/* cofiguração do meunu*/
+
+ul li{
+list-style-type:none;
+display:inline;
+font-size:25px;
+background:#1ca2ce;
+margin-right:5px;
+padding:2px;
+}
+
+/*Evento do mouse (rato)*/
+
+ul li:hover{
+background:#A52A2A;
+
+}
+
+/* cofiguração da lista ordenada, desordenada e a âncora*/
+
+ul li a{
+text-decoration:none;
+color:#fff;
+border-top:2px solid black;
+border-bottom:2px solid black;
+}
+
+/* controla o menu quanto a sua posição*/
+
+#menu{
+margin-top:-55px;
+margin-right:20px;
+}
+
+#fb{
+margin-right:0px;
+margin-top:5px;
+height:30px;
+width:30px;
+}
+#tw{
+margin-top:-100px;
+margin-top:5px;
+height:30px;
+width:30px;
+}
+#pesq{
+margin-top:-5px;
+}
+pre {
+color:white;
+}
+h3{
+color:white;
+}
+#teste{
+margin-top:-30px;
+margin-left:800px;
+}
+
+
+table{
+border-collapse:collapse;
+}
+td{
+height:150px;
+width:324px;
+}
+
+#imagensprom{
+border: 1px solid blue;
+width:1000px;
+height:700px;
+}
+
+#prom1{
+float:left;
+margin-left:5px;
+margin-top:10px;
+}
+
+
+#prom3{
+float:right;
+margin-right:5px;
+margin-top:10px;
+
+}
+#prom4{
+float:right;
+margin-top:10px;
+margin-right:50px;
+
+}
+#prom5{
+float:left;
+margin-left:-100px;
+margin-top:-100px;
+padding:100px;
+}
+
+#prom6{
+float:right;
+margin-right:5px;
+margin-top:10px;
+
+}
+
+#prom7{
+float:left;
+
+margin-left:-60px;
+;
+
+}
+
+ #ico0{
+	 float:left;
+	 width:25px;
+	 height:30px;
+	 margin-left:40px;
+	 margin-top:-5px;
+	 }
+

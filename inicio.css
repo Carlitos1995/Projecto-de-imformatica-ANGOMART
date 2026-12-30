@@ -1,0 +1,238 @@
+
+/*cor do fundo */
+
+body{
+background:#2F4F4F;
+}
+
+/*definição da página (largura,altura entre outros atributos)*/
+
+#tudo{
+width:1200px;
+height:1100px;
+background-color:#E0FFFF;
+margin-top:50px;
+border-radius:5px;
+}
+
+/*Cabeçalho*/
+
+#cabeca{
+width:1200px;
+height:100px;
+background-color:#1ca2ce;
+}
+
+/*logotipo do mercado*/
+
+#img0{
+float:left;
+}
+
+/* cofiguração do meunu*/
+
+ul li{
+list-style-type:none;
+display:inline;
+font-size:25px;
+background:#1ca2ce;
+margin-right:5px;
+padding:2px;
+}
+
+/*Evento do mouse (rato)*/
+
+ul li:hover{
+background:#A52A2A;
+
+}
+
+/* cofiguração da lista ordenada, desordenada e a âncora*/
+
+ul li a{
+text-decoration:none;
+color:#fff;
+border-top:2px solid black;
+border-bottom:2px solid black;
+}
+
+/* controla o menu quanto a sua posição*/
+
+#menu{
+margin-top:-55px;
+margin-right:20px;
+}
+#img1{
+float:left;
+margin-left:5px;
+}
+#img1: hover{
+background:red;
+}
+#fb{
+margin-right:0px;
+margin-top:5px;
+height:30px;
+width:30px;
+}
+#tw{
+margin-top:-100px;
+margin-top:5px;
+height:30px;
+width:30px;
+}
+#pesq{
+margin-top:-5px;
+}
+pre {
+color:white;
+}
+h3{
+color:white;
+}
+#teste{
+margin-top:-30px;
+margin-left:800px;
+}
+
+#janela{
+width:370px;
+height:200px;
+background:#E0FFFF;
+border:1px solid blue;
+position:relative;
+float:right;
+}
+
+#janela2{
+width:100px;
+height:150px;
+background:white;
+border:1px solid blue;
+position:relative;
+float:left;
+margin-top: 30px;
+margin-left:-500px;
+}
+
+#janela3{
+width:250px;
+height:150px;
+background:white;
+border:1px solid blue;
+position:relative;
+float:left;
+margin-left:270px;
+margin-top: 3px;
+}
+
+
+#janela4{
+width:250px;
+height:150px;
+background:white;
+border:1px solid blue;
+position:relative;
+float:left;
+margin-left:15px;
+margin-top: 3px;
+}
+
+#janela5{
+width:250px;
+height:150px;
+background:white;
+border:1px solid blue;
+position:relative;
+float:left;
+margin-left:-785px;
+margin-top: 170px;
+}
+
+#janela6{
+width:250px;
+height:150px;
+background:white;
+border:1px solid blue;
+position:relative;
+float:left;
+margin-left:-520px;
+margin-top: 170px;
+
+}
+
+#janela7{
+width:250px;
+height:150px;
+background:white;
+border:1px solid blue;
+position:relative;
+float:left;
+margin-left:-250px;
+margin-top: 170px;
+
+}
+#v1{
+float:right;
+margin-top:5px;
+}
+#bt{
+margin-top:-20px;
+}
+#texto{
+color:white;
+width:1173px;
+height:20px;
+background:#1ca2ce;
+border:1px solid blue;
+position:relative;
+float:left;
+margin-left:5px;
+margin-top: 5px;
+}
+#texto0 {
+float:left;
+margin-left:20px;
+}
+
+#texto1{
+float:left;
+margin-left:30px;
+}
+#texto2 {
+float:left;
+margin-left:60px;
+}
+#rodape1{
+
+     width:90%;
+   height:200px; 
+  margin-top:-200px;    
+   background-color:#1ca2ce ;
+}
+#texto{
+color:white;
+width:797px;
+height:20px;
+background:#1ca2ce;
+border:1px solid blue;
+position:relative;
+float:left;
+margin-left:5px;
+margin-top: 5px;
+}
+#texto2{
+text-align:justify;
+margin-left:45px;
+margin-right:25px;
+font-size:15px;
+}
+
+#texto6{
+text-align:justify;
+font-size:15px;
+margin-left:50px;
+margin-right:-100px;
+margin-top:-1px;
+float:left;
+}

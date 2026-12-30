@@ -1,0 +1,201 @@
+
+/*cor do fundo */
+
+body{
+background:#2F4F4F;
+}
+
+/*efinição da página (largura,altura entre outros atributos)*/
+
+#tudo{
+width:1200px;
+height:1500px;
+background-color:#E0FFFF;
+margin-top:50px;
+border-radius:5px;
+}
+
+/*Cabeçalho*/
+
+#cabeca{
+width:1200px;
+height:100px;
+background-color:#1ca2ce;
+}
+
+/*logotipo do mercado*/
+
+#img0{
+float:left;
+}
+
+/* cofiguração do meunu*/
+
+ul li{
+list-style-type:none;
+display:inline;
+font-size:25px;
+background:#1ca2ce;
+margin-right:5px;
+padding:2px;
+}
+
+/*Evento do mouse (rato)*/
+
+ul li:hover{
+background:#A52A2A;
+color: red;
+-webkit-transform:scale(1);
+-webkit-transition: 0.2s linear;
+
+
+}
+
+/* cofiguração da lista ordenada, desordenada e a âncora*/
+
+ul li a{
+text-decoration:none;
+color:#fff;
+border-top:2px solid black;
+border-bottom:2px solid black;
+
+}
+
+/* controla o menu quanto a sua posição*/
+
+#menu{
+margin-top:-55px;
+margin-right:20px;
+}
+#img1{
+float:left;
+margin-left:5px;
+}
+#img1: hover{
+background:red;
+}
+#fb{
+margin-right:0px;
+margin-top:5px;
+height:30px;
+width:30px;
+}
+#tw{
+margin-top:-100px;
+margin-top:5px;
+height:30px;
+width:30px;
+}
+#pesq{
+margin-top:-5px;
+}
+pre {
+color:white;
+}
+h3{
+color:blue;
+}
+p{
+text-align:center;
+text-indent:40px;
+text-align:justify;
+}
+
+ #ico0{
+	 float:left;
+	 width:25px;
+	 height:30px;
+	 margin-left:40px;
+	 }
+	 
+#img8{
+width:290px;
+height:200px;
+
+}
+#pruduto{
+height:800px;
+background:#E6E6FA;
+width:200px;
+border:1px solid blue;
+float:left;
+margin-top: 30px;
+margin-left:3px;
+
+}
+
+table{
+margin-left:-90px;
+margin-top:-30px;
+width:600px;
+height:800px;
+border:1px solid blue;
+background:#E6E6FA;
+}
+td{
+width:50px;
+height:100px;
+}
+h2{
+background:blue;
+color:white;
+}
+#img1{
+width:300px;
+height:200px;
+
+}
+#img2{
+width:300px;
+height:200px;
+}
+#img3{
+width:300px;
+height:200px;
+}
+#img4{
+margin-top:50px;
+width:900px;
+height:200px;
+border:1px solid red;
+}
+hr{
+color:red;
+width:600px;
+}
+
+#texto{
+color:white;
+width:797px;
+height:20px;
+background:#1ca2ce;
+border:1px solid blue;
+position:relative;
+float:left;
+margin-left:5px;
+margin-top: 5px;
+}
+#texto2{
+text-align:justify;
+margin-left:45px;
+margin-right:25px;
+font-size:15px;
+}
+
+#texto6{
+text-align:justify;
+font-size:15px;
+margin-left:50px;
+margin-right:-200px;
+margin-top:-10px;
+float:left;
+}
+
+#prod{
+width:1100px;
+height:300px;
+border:2px solid blue;
+margin-top:40px;
+
+}
+

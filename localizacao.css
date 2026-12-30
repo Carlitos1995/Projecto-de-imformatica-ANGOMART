@@ -1,0 +1,156 @@
+
+/*cor do fundo */
+
+body{
+background:#2F4F4F;
+height:700;
+}
+
+/*efinição da página (largura,altura entre outros atributos)*/
+
+#tudo{
+width:1200px;
+height:1400px;
+background-color:#E0FFFF;
+margin-top:50px;
+border-radius:5px;
+}
+
+/*Cabeçalho*/
+
+#cabeca{
+width:1200px;
+height:100px;
+background-color:#1ca2ce;
+}
+
+/*logotipo do mercado*/
+
+#img0{
+float:left;
+}
+
+/* cofiguração do meunu*/
+
+ul li{
+list-style-type:none;
+display:inline;
+font-size:25px;
+background:#1ca2ce;
+margin-right:5px;
+padding:2px;
+}
+
+/*Evento do mouse (rato)*/
+
+ul li:hover{
+background:#A52A2A;
+
+}
+
+/* cofiguração da lista ordenada, desordenada e a âncora*/
+
+ul li a{
+text-decoration:none;
+color:#fff;
+border-top:2px solid black;
+border-bottom:2px solid black;
+}
+
+/* controla o menu quanto a sua posição*/
+
+#menu{
+margin-top:-55px;
+margin-right:20px;
+}
+#img1{
+float:left;
+margin-left:5px;
+}
+#img1: hover{
+background:red;
+}
+#fb{
+margin-right:0px;
+margin-top:5px;
+height:30px;
+width:30px;
+}
+#tw{
+margin-top:-100px;
+margin-top:5px;
+height:30px;
+width:30px;
+}
+#pesq{
+margin-top:-5px;
+}
+pre {
+color:white;
+}
+h3{
+color:white;
+}
+	p{
+   text-align: justify;
+   text-indent: 50pt;
+   font-size: 15pt;
+   }
+	h1{ font-family: ariel;
+	font-size: 30pt;
+	color: blue;
+	text-shadow: 1px 1px 1px blue;
+	  }
+	  
+	  div#interface {
+	  width: 1200px;
+	  margin: 20px auto 20px auto;
+	 	  padding: 10px;
+	  }
+	  
+	  div#corpo{
+	  padding-right: 10px;
+	  display: block;
+	  width: 400px;
+	  float: left;
+	  margin: 80px 10px 20px 10px;
+	  border-right: 1px solid black;
+	  border-bottom: 1px solid black;
+	  }
+	  
+	  div#lateral{
+	  display: block;
+	  width: 323px;
+	  float: right;
+	   margin: 30px 10px 10px 10px;
+	   margin-right:350px;
+	   font-size:20px;
+	  }
+	  
+
+#img8{
+top
+float:right;
+}
+
+
+ #ico0{
+	 float:left;
+	 width:25px;
+	 height:30px;
+	 margin-left:40px;
+	 }
+	 
+
+div#provincia{
+height:200px;
+background:#E6E6FA;
+width:200px;
+border:1px solid blue;
+margin-bottom;
+display: block;
+margin-right:600px;
+margin: 10px 45px 2000px 1000px;
+margin-top:-1000px;
+float: right;
+}
